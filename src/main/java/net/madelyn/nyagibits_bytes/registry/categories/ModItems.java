@@ -637,6 +637,34 @@ public class ModItems {
     add(new ItemInfo("petroleum_jelly", Tab.ITEMS));
     // Cordite added 11/13/26 - Nyagi
     add(new ItemInfo("cordite", Tab.ITEMS));
+    // Beeswax added 11/22/26 - Nyagi
+    add(new ItemInfo("beeswax", Tab.ITEMS));
+    // Solid Slack Wax added 11/23/26 - Nyagi
+    add(new ItemInfo("slack_wax_solid", Tab.ITEMS));
+    // Oil-Separated Slack Wax added 11/23/26 - Nyagi
+    add(new ItemInfo("slack_wax_separated", Tab.ITEMS));
+    // Unrefined Paraffin Wax added 11/23/26 - Nyagi
+    add(new ItemInfo("paraffin_wax_unrefined", Tab.ITEMS));
+    // Residue Wax added 11/23/26 - Nyagi
+    add(new ItemInfo("residue_wax", Tab.ITEMS));
+    // Rock Digester added 11/23/26 - Nyagi
+    add(new ItemInfo("rock_digester", Tab.ITEMS));
+    // Digested Fuchsite added 11/23/26 - Nyagi
+    add(new ItemInfo("digested_fuchsite", Tab.ITEMS));
+    // Digested Talc added 11/23/26 - Nyagi
+    add(new ItemInfo("digested_talc", Tab.ITEMS));
+    // Digested Gneiss added 11/23/26 - Nyagi
+    add(new ItemInfo("digested_gneiss", Tab.ITEMS));
+    // Digested Mycelite added 11/23/26 - Nyagi
+    add(new ItemInfo("digested_mycelite", Tab.ITEMS));
+    // Digested Cataclasite added 11/23/26 - Nyagi
+    add(new ItemInfo("digested_cataclasite", Tab.ITEMS));
+    // Digested Solite added 11/23/26 - Nyagi
+    add(new ItemInfo("digested_solite", Tab.ITEMS));
+    // Digested Lunite added 11/23/26 - Nyagi
+    add(new ItemInfo("digested_lunite", Tab.ITEMS));
+    // Digested Rosy Talc added 11/23/26 - Nyagi
+    add(new ItemInfo("digested_talc_rosy", Tab.ITEMS));
 
     //Scrap system
     //  Plastonium Paste I  added 2/3/26 - Nyagi

@@ -144,6 +144,14 @@ public class ModFluids {
         add(new FluidInfo.Builder("sludge_bastnasite", 0xA1571e38));
         // Xenotime Sludge - Added 11/11/26
         add(new FluidInfo.Builder("sludge_xenotime", 0xA14a3c2a));
+        // Adulterated Chorus Juice - Added 11/22/26
+        add(new FluidInfo.Builder("chorus_juice_adulterated", 0xA1bc3fcf));
+        // Liquid Slack Wax - Added 11/23/26
+        add(new FluidInfo.Builder("slack_wax", 0xA19c7d48));
+        // Dissolved Slack Wax - Added 11/23/26
+        add(new FluidInfo.Builder("slack_wax_dissolved", 0xA1878d5e));
+        // Unrefined Residue Wax - Added 11/23/26
+        add(new FluidInfo.Builder("residue_wax_unrefined", 0xA14e5331));
 
 
     }
