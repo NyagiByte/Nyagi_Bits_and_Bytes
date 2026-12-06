@@ -1,0 +1,290 @@
+{
+  "type": "nyagibits_bytes:stack_merge",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_iron_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_iron_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_iron_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_iron_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_iron_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_coal_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_coal_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_coal_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_coal_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_coal_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_copper_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_copper_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_copper_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_copper_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_copper_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_tin_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_tin_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_tin_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_tin_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_tin_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_uranium_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_uranium_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_uranium_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_uranium_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_uranium_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_nickel_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_nickel_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_nickel_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_nickel_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_nickel_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_lead_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_lead_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_lead_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_lead_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_lead_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_bauxite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_bauxite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_bauxite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_bauxite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_bauxite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_zinc_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_zinc_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_zinc_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_zinc_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_zinc_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_quartz_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_quartz_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_quartz_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_quartz_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_quartz_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_gemstones_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_gemstones_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_gemstones_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_gemstones_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_gemstones_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_redstone_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_redstone_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_redstone_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_redstone_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_redstone_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_electrum_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_electrum_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_electrum_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_electrum_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_electrum_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/conglomerate_migmamite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/dense_conglomerate_migmamite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/hyper_conglomerate_migmamite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/tectonic_conglomerate_migmamite_ore"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "nyagibits_bytes:blocks/core_conglomerate_migmamite_ore"
+        }
+      ]
+    }
+  ]
+}

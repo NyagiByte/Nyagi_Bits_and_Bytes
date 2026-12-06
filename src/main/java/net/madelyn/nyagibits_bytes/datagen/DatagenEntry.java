@@ -36,11 +36,11 @@ public class DatagenEntry {
             generator.addProvider(true, new LootTableProvider(
                     generator.getPackOutput(),
                     Collections.emptySet(),
-                    List.of(new LootTableProvider.SubProviderEntry(
-                            () -> new BlockLootTableDatagen(event.getExistingFileHelper()),
-                            LootContextParamSets.BLOCK
-                    ))
-            ));
+                    List.of(new LootTableProvider.SubProviderEntry(() -> new BlockLootTableDatagen(event.getExistingFileHelper()), LootContextParamSets.BLOCK))));
+            generator.addProvider(
+                    event.includeServer(),
+                    new BlockLootModDatagen(generator.getPackOutput())
+            );
             // generator.addProvider(true, new LootTableDatagen(generator, event.getExistingFileHelper()));
         }
     }
