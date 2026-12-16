@@ -665,6 +665,12 @@ public class ModItems {
     add(new ItemInfo("digested_lunite", Tab.ITEMS));
     // Digested Rosy Talc added 11/23/26 - Nyagi
     add(new ItemInfo("digested_talc_rosy", Tab.ITEMS));
+    // Scoured Wool added 12/15/26 - Nyagi
+    add(new ItemInfo("wool_scoured", Tab.ITEMS));
+    // Carded Wool added 12/15/26 - Nyagi
+    add(new ItemInfo("wool_carded", Tab.ITEMS));
+    // Woolen Yarn added 12/15/26 - Nyagi
+    add(new ItemInfo("wool_yarn", Tab.ITEMS));
 
     //Scrap system
     //  Plastonium Paste I  added 2/3/26 - Nyagi

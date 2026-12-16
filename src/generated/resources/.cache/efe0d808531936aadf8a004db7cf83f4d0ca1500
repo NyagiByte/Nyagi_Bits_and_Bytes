@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-23T22:07:28.0517846	Item Models: nyagibits_bytes
+// 1.20.1	2026-12-15T22:46:47.5308982	Item Models: nyagibits_bytes
 f46f3ad7084615037f94f72c8a2e36f9d49a3814 assets/nyagibits_bytes/models/item/1_4_dimethoxybenzene_dust.json
 943e7c163efff69fd7b3eef7ec4178f28ae343e6 assets/nyagibits_bytes/models/item/2d_textures.json
 a1570e6fb1739636dbe8e54f331e6b1fb92aab30 assets/nyagibits_bytes/models/item/2lbxyud1od.json
@@ -1569,6 +1569,9 @@ d9fd5687d92523663ccfed6ad099f99f85ed628e assets/nyagibits_bytes/models/item/whit
 9f5e023663b00e85e2ed291556afd4e2ac9ba150 assets/nyagibits_bytes/models/item/wood_ash.json
 e320ae4918ddc56e6ba742770b498ff1a463cc84 assets/nyagibits_bytes/models/item/wood_knots.json
 2e4a42932e16ead90c6fbbcd9d9e0beb4daed9c1 assets/nyagibits_bytes/models/item/wood_sealant.json
+d81c82ea5bab30a0f502e9f11354f715f6cc08a0 assets/nyagibits_bytes/models/item/wool_carded.json
+f77023e71d181d71c33602b4e7876037d7c96fd9 assets/nyagibits_bytes/models/item/wool_scoured.json
+58cee827b5e5721d250db815e6da2650350ee489 assets/nyagibits_bytes/models/item/wool_yarn.json
 d3e8ee284d197d91a76250d9406cc77bbb56e013 assets/nyagibits_bytes/models/item/woven_cloth.json
 c37e5c8756290e902ce38ed9b66d8b7aaf55b96c assets/nyagibits_bytes/models/item/wrought_ball_bearing.json
 074a185af1da88336614da57942c3d23354c9ad7 assets/nyagibits_bytes/models/item/wrought_iron_rod.json
