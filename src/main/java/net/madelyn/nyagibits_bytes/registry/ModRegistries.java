@@ -1,5 +1,6 @@
 package net.madelyn.nyagibits_bytes.registry;
 
+import com.mojang.serialization.Codec;
 import net.madelyn.nyagibits_bytes.NyagiBits_Bytes;
 import net.madelyn.nyagibits_bytes.content.block.NBNBBlockItem;
 import net.madelyn.nyagibits_bytes.misc.Utils;
@@ -13,6 +14,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.material.Fluid;
+import net.minecraftforge.common.loot.IGlobalLootModifier;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fluids.FluidType;
 import net.minecraftforge.registries.DeferredRegister;
@@ -40,6 +42,8 @@ public class ModRegistries {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, NyagiBits_Bytes.MOD_ID);
     public static final DeferredRegister<Enchantment> ENCHANTMENTS =
             DeferredRegister.create(ForgeRegistries.ENCHANTMENTS, MOD_ID);
+    public static final DeferredRegister<Codec<? extends IGlobalLootModifier>> LOOT_MODIFIERS =
+            DeferredRegister.create(ForgeRegistries.Keys.GLOBAL_LOOT_MODIFIER_SERIALIZERS, NyagiBits_Bytes.MOD_ID);
 
 
     public static final List<ItemInfo> ITEMS_LIST = new ArrayList<>();
@@ -86,6 +90,7 @@ public class ModRegistries {
         FLUID_TYPES.register(eventBus);
         CREATIVE_TABS.register(eventBus);
         ENCHANTMENTS.register(eventBus);
+        LOOT_MODIFIERS.register(eventBus);
     }
 
 

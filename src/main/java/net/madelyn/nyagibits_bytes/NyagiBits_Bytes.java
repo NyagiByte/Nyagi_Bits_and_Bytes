@@ -40,6 +40,7 @@ public class NyagiBits_Bytes {
         ModEnchantments.init();
         ModCreativeModeTab.init();
         ModOPAMetals.init();
+        ModLootModifiers.init();
 
         ModRegistries.initRegistry();
 
