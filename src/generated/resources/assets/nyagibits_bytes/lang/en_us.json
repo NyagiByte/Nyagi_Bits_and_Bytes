@@ -1945,6 +1945,7 @@
   "item.nyagibits_bytes.incomplete_charger": "Incomplete Charger",
   "item.nyagibits_bytes.incomplete_color_applicator": "Incomplete Color Applicator",
   "item.nyagibits_bytes.incomplete_controller": "Incomplete Controller",
+  "item.nyagibits_bytes.incomplete_controller_adv": "Incomplete Controller [Adv]",
   "item.nyagibits_bytes.incomplete_energy_acceptor": "Incomplete Energy Acceptor",
   "item.nyagibits_bytes.incomplete_energy_cell": "Incomplete ME Energy Cell",
   "item.nyagibits_bytes.incomplete_engineering_dud": "Incomplete Engineering Dud",

@@ -1517,6 +1517,8 @@ public class ModItems {
 
     // Incomplete Controller added 2/20/24 - Nyagi
     add(new ItemInfo("incomplete_controller", Tab.SEQUENCE, "incomplete_ae2_assembly"));
+    // Incomplete Controller Adv added 12/21/26 - Nyagi
+    add(new ItemInfo("incomplete_controller_adv", Tab.SEQUENCE, "incomplete_ae2_assembly"));
     // Incomplete Cell Workbench added 2/20/24 - Nyagi
     add(new ItemInfo("incomplete_cell_workbench", Tab.SEQUENCE, "incomplete_ae2_assembly"));
     // Incomplete ME Item Cell Housing added 2/20/24 - Nyagi

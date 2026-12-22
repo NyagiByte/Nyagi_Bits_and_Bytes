@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-15T22:46:47.5308982	Item Models: nyagibits_bytes
+// 1.20.1	2026-12-21T21:46:13.1911996	Item Models: nyagibits_bytes
 f46f3ad7084615037f94f72c8a2e36f9d49a3814 assets/nyagibits_bytes/models/item/1_4_dimethoxybenzene_dust.json
 943e7c163efff69fd7b3eef7ec4178f28ae343e6 assets/nyagibits_bytes/models/item/2d_textures.json
 a1570e6fb1739636dbe8e54f331e6b1fb92aab30 assets/nyagibits_bytes/models/item/2lbxyud1od.json
@@ -598,6 +598,7 @@ f1192e106ce45640013c20c755f54eb01a003f4a assets/nyagibits_bytes/models/item/inco
 6f5b60bfecbef87fafad388409d73f47e0d90e0e assets/nyagibits_bytes/models/item/incomplete_charger.json
 6f5b60bfecbef87fafad388409d73f47e0d90e0e assets/nyagibits_bytes/models/item/incomplete_color_applicator.json
 6f5b60bfecbef87fafad388409d73f47e0d90e0e assets/nyagibits_bytes/models/item/incomplete_controller.json
+6f5b60bfecbef87fafad388409d73f47e0d90e0e assets/nyagibits_bytes/models/item/incomplete_controller_adv.json
 6f5b60bfecbef87fafad388409d73f47e0d90e0e assets/nyagibits_bytes/models/item/incomplete_energy_acceptor.json
 6f5b60bfecbef87fafad388409d73f47e0d90e0e assets/nyagibits_bytes/models/item/incomplete_energy_cell.json
 f8fbcc15e4dd858e18d17d15a4a62375b70b90c6 assets/nyagibits_bytes/models/item/incomplete_engineering_dud.json

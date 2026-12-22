@@ -2256,6 +2256,7 @@
   "block.nyagibits_bytes.pure_polonium_block": "Block of Pure Polonium",
 
   "item.nyagibits_bytes.incomplete_controller": "Incomplete Controller",
+  "item.nyagibits_bytes.incomplete_controller_adv": "Incomplete Controller [Adv]",
   "item.nyagibits_bytes.incomplete_cell_workbench": "Incomplete Cell Workbench",
   "item.nyagibits_bytes.incomplete_me_item_cell_housing": "Incomplete ME Item Cell Housing",
   "item.nyagibits_bytes.incomplete_charged_quartz_fixture": "Incomplete Charged Quartz Fixture",
