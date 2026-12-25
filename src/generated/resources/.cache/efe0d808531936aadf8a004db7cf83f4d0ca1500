@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-21T21:46:13.1911996	Item Models: nyagibits_bytes
+// 1.20.1	2026-12-24T20:10:27.7059645	Item Models: nyagibits_bytes
 f46f3ad7084615037f94f72c8a2e36f9d49a3814 assets/nyagibits_bytes/models/item/1_4_dimethoxybenzene_dust.json
 943e7c163efff69fd7b3eef7ec4178f28ae343e6 assets/nyagibits_bytes/models/item/2d_textures.json
 a1570e6fb1739636dbe8e54f331e6b1fb92aab30 assets/nyagibits_bytes/models/item/2lbxyud1od.json
@@ -486,6 +486,7 @@ bce899b75446786b05b20a3ae07ba42c5f7ba52f assets/nyagibits_bytes/models/item/end_
 abf10abc5a7f17cc2ac2779a3f7655b3f2e9c1e6 assets/nyagibits_bytes/models/item/energized_frame.json
 4daf6887ce18912c512649982d05d0109c749038 assets/nyagibits_bytes/models/item/energized_wires.json
 34357a7bea32a67d9c5d47746d2972ab405f99f5 assets/nyagibits_bytes/models/item/engineering_dud.json
+3c9eb5fb1b9e92895d564f0e375b3b4431930b93 assets/nyagibits_bytes/models/item/enriched_soul_soil.json
 4667b1e59a14780d2f3b939be5c8c6b8f412c966 assets/nyagibits_bytes/models/item/entropinnyum_mush.json
 5ce0380b82f1ff4c91d882e8cfd18d635928b81f assets/nyagibits_bytes/models/item/etched_living_wood.json
 04c18fa0f482f3aa2854d25df34690913f1893b4 assets/nyagibits_bytes/models/item/etched_redstone_plate.json

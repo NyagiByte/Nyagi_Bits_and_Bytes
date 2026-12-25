@@ -1,4 +1,4 @@
-// 1.20.1	2026-04-09T15:52:18.378077487	Block Models: nyagibits_bytes
+// 1.20.1	2026-12-24T20:10:27.7230777	Block Models: nyagibits_bytes
 3083216b170c7691e5d09f45d6ef9c87c1657371 assets/nyagibits_bytes/models/block/2lbxyud1od.json
 f360f09fad6409df7c343929df4dc73518b73f1e assets/nyagibits_bytes/models/block/7y5r4jwg8m.json
 88df8dfd17990861fea06d0ff0ff60bdbd84eafa assets/nyagibits_bytes/models/block/basalt_boninite_pseudo.json
@@ -61,6 +61,7 @@ fbbb97f7e8c7360b50ff093503ebf71ecc60f308 assets/nyagibits_bytes/models/block/den
 23c9b3f44f4bd0756d8aa78067d1b3ff835a43dd assets/nyagibits_bytes/models/block/dense_conglomerate_zinc_ore.json
 67f02f0b5feef1de3c5d3e7f0e92b3777a75ef7c assets/nyagibits_bytes/models/block/dg_pure_metal_block.json
 de09b1eca5c037f1e2965a5dd243fe8d285a1aca assets/nyagibits_bytes/models/block/ejecta.json
+858968ef1e02d9edabe73a7953f94cb2b0f1e563 assets/nyagibits_bytes/models/block/enriched_soul_soil.json
 cd737e3340a2fd19ffd6f62507ea915612e9a072 assets/nyagibits_bytes/models/block/etched_living_wood.json
 7228217dbdfd70c9e9ddc0cccbff73c987373dbf assets/nyagibits_bytes/models/block/flake.json
 29e2e292a80672e801992a064a0be11001e91cc5 assets/nyagibits_bytes/models/block/glimmering_andesite.json

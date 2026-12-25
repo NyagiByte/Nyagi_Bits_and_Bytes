@@ -1,4 +1,4 @@
-// 1.20.1	2026-04-09T15:52:18.378884592	Loot Tables
+// 1.20.1	2026-12-24T20:10:27.7250838	Loot Tables
 d8a54367eaea47a28c41b15e02e0d0511cbbd5a7 data/nyagibits_bytes/loot_tables/blocks/2lbxyud1od.json
 7c85d77c4ac788d16c7a6e31c9173ead17053223 data/nyagibits_bytes/loot_tables/blocks/7y5r4jwg8m.json
 10d306ef440a557289c1ae14c015ed0cbdf22920 data/nyagibits_bytes/loot_tables/blocks/block_aquamarine.json
@@ -55,6 +55,7 @@ bbabc287d5abdc6585e402e7729d62a791fc5067 data/nyagibits_bytes/loot_tables/blocks
 a92a41a82f045302f87c29dc2e5083e24214ff09 data/nyagibits_bytes/loot_tables/blocks/dense_conglomerate_tin_ore.json
 292275530c68b25e36e856a2c5d0a33c27dae5eb data/nyagibits_bytes/loot_tables/blocks/dense_conglomerate_uranium_ore.json
 a00243db0b1e1bcf5de83ae61c1f69bdee5284d3 data/nyagibits_bytes/loot_tables/blocks/dense_conglomerate_zinc_ore.json
+fa5634794fa3080f6bdb135cab9a6702c0780b97 data/nyagibits_bytes/loot_tables/blocks/enriched_soul_soil.json
 7dbf9957c3505b988d48170606df02d45ae3d018 data/nyagibits_bytes/loot_tables/blocks/etched_living_wood.json
 2c683eb8d27a736a9a6bb60d70319d85093c328c data/nyagibits_bytes/loot_tables/blocks/glimmering_andesite.json
 acad7f00a42ef0a13df8ec469bc7ebd2ce53511a data/nyagibits_bytes/loot_tables/blocks/glimmering_log.json

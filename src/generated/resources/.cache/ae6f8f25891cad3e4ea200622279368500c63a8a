@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-23T18:56:04.7452203	Block States: nyagibits_bytes
+// 1.20.1	2026-12-24T20:10:27.7280851	Block States: nyagibits_bytes
 e5a33b4a2db42195222fa1709b3d9533ac41e453 assets/nyagibits_bytes/blockstates/1_3_butadiene_block.json
 e5a33b4a2db42195222fa1709b3d9533ac41e453 assets/nyagibits_bytes/blockstates/1_4_butanediol_block.json
 e5a33b4a2db42195222fa1709b3d9533ac41e453 assets/nyagibits_bytes/blockstates/1_4_butynediol_block.json
@@ -121,6 +121,7 @@ e5a33b4a2db42195222fa1709b3d9533ac41e453 assets/nyagibits_bytes/blockstates/dms_
 e5a33b4a2db42195222fa1709b3d9533ac41e453 assets/nyagibits_bytes/blockstates/dowsil_102f_additive_block.json
 1a4c8905b4e83423f6c5e87ff671a263901d9bb7 assets/nyagibits_bytes/blockstates/ejecta.json
 e5a33b4a2db42195222fa1709b3d9533ac41e453 assets/nyagibits_bytes/blockstates/endstone_leach_water_block.json
+8ddec2945841c11ee0f13b8056fa77246f3a3bf8 assets/nyagibits_bytes/blockstates/enriched_soul_soil.json
 d8dabdf4d46581d0a8c5ea0c3033c562bcd6c8c7 assets/nyagibits_bytes/blockstates/etched_living_wood.json
 e5a33b4a2db42195222fa1709b3d9533ac41e453 assets/nyagibits_bytes/blockstates/ethylene_block.json
 e5a33b4a2db42195222fa1709b3d9533ac41e453 assets/nyagibits_bytes/blockstates/ethylene_oxide_block.json
