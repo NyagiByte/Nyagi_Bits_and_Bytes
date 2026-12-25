@@ -121,6 +121,8 @@
   "block.nyagibits_bytes.dowsil_102f_additive_block": "DOWSIL 102F Additive",
   "block.nyagibits_bytes.ejecta": "Loose Ejecta",
   "block.nyagibits_bytes.endstone_leach_water_block": "Endstone-Leach Water",
+  "block.nyagibits_bytes.enriched_soul_soil": "Enriched Soul Soil",
+  "block.nyagibits_bytes.enriched_soul_soil.desc": "Turns out, bare soul sand is\nnot that great for nether wart.\nThis should be a far nicer soil.\nYes, the souls are required.",
   "block.nyagibits_bytes.etched_living_wood": "Etched Living Wood",
   "block.nyagibits_bytes.ethylene_block": "Impure Ethylene",
   "block.nyagibits_bytes.ethylene_oxide_block": "Ethylene Oxide",

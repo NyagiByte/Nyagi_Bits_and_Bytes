@@ -15,6 +15,7 @@ public class ModTags {
         public static final TagKey<Block> NEEDS_FLAKE_TOOL = tag("needs_flake_tool");
 
         public static final TagKey<Block> EXCAVATING_BLACKLIST = tag("excavating_blacklist");
+        public static final TagKey<Block> CAN_GROW_NETHER_WART = tag("nether_wart_soil");
 
 
         private static TagKey<Block> tag(String name) {

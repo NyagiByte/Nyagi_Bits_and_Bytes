@@ -3,9 +3,9 @@ package net.madelyn.nyagibits_bytes;
 --------------------------------------------------------------------------------*/
 
 import com.mojang.logging.LogUtils;
+import net.madelyn.nyagibits_bytes.misc.Utils;
 import net.madelyn.nyagibits_bytes.registry.ModRegistries;
 import net.madelyn.nyagibits_bytes.registry.categories.*;
-import net.madelyn.nyagibits_bytes.misc.Utils;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.world.item.Item;
@@ -19,7 +19,6 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.registries.RegisterEvent;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/mods.toml file

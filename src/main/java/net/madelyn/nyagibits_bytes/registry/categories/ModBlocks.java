@@ -1,6 +1,7 @@
 package net.madelyn.nyagibits_bytes.registry.categories;
 
 import net.madelyn.nyagibits_bytes.NyagiBits_Bytes;
+import net.madelyn.nyagibits_bytes.content.block.custom.RichSoulSoilBlock;
 import net.madelyn.nyagibits_bytes.registry.ModRegistries;
 import net.madelyn.nyagibits_bytes.registry.helpers.BlockInfo;
 import net.madelyn.nyagibits_bytes.misc.Utils.Tab;
@@ -146,6 +147,8 @@ public class ModBlocks {
         add(new BlockInfo("iridium_tektite_rock",SoundType.GLASS, 1f, true, Tab.BLOCKS));
         //Loose Ejecta added 3/25/25 - Nyagi
         add(new BlockInfo("ejecta",SoundType.SAND, 1f, true, Tab.BLOCKS));
+        //Enriched Soul Soil added 12/25/26(merry crisis) - Barza
+        add(new BlockInfo(RichSoulSoilBlock::new, "enriched_soul_soil", SoundType.SOUL_SOIL, 1f, false, Tab.BLOCKS));
     }
 
     //A small helper function to add the data for all 5 conglomerate ores for each type.

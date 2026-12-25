@@ -1,7 +1,8 @@
-package net.madelyn.nyagibits_bytes.content.item;
+package net.madelyn.nyagibits_bytes.content.item.custom;
 
 import com.google.common.collect.LinkedHashMultimap;
 import com.google.common.collect.Multimap;
+import net.madelyn.nyagibits_bytes.content.item.NBNBItem;
 import net.madelyn.nyagibits_bytes.misc.Utils;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;

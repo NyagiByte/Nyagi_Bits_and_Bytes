@@ -1855,6 +1855,8 @@
   "block.nyagibits_bytes.lechatelierite": "Lechatelierite",
   "block.nyagibits_bytes.iridium_tektite_rock": "Iridium Enriched Tektite Rock",
   "block.nyagibits_bytes.ejecta": "Loose Ejecta",
+  "block.nyagibits_bytes.enriched_soul_soil": "Enriched Soul Soil",
+  "block.nyagibits_bytes.enriched_soul_soil.desc": "Turns out, bare soul sand is\nnot that great for nether wart.\nThis should be a far nicer soil.\nYes, the souls are required.",
 
   "block.nyagibits_bytes.conglomerate_iron_ore": "Conglomerate Iron Ore",
   "block.nyagibits_bytes.dense_conglomerate_iron_ore": "Dense Conglomerate Iron Ore",

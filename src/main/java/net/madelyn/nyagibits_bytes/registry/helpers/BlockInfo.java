@@ -7,6 +7,8 @@ import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
+import java.util.function.Function;
+
 public class BlockInfo {
     private final String id;
     private final SoundType soundtype;
@@ -16,7 +18,16 @@ public class BlockInfo {
     private int tint = -1;
     private boolean isTinted = false;
     private String abbreviation = "";
+    Function<BlockBehaviour.Properties, Block> constructor = null;
 
+    public BlockInfo(Function<BlockBehaviour.Properties, Block> constructor, String id, SoundType soundtype, float str, boolean tool, Utils.Tab tab){
+        this.constructor = constructor;
+        this.id = id;
+        this.soundtype = soundtype;
+        this.strength = str;
+        this.requiresTool = tool;
+        this.tab = tab;
+    }
 
     public BlockInfo(String id, SoundType soundtype, float str, boolean tool, Utils.Tab tab){
         this.id = id;
@@ -61,6 +72,7 @@ public class BlockInfo {
         BlockBehaviour.Properties props = BlockBehaviour.Properties.of()
                 .strength(strength).sound(soundtype);
         if(requiresTool) props = props.requiresCorrectToolForDrops();
+        if(constructor != null) return constructor.apply(props);
         return isTinted ? new NBNBBlock(props, tint) : new NBNBBlock(props);
     }
     //This is mostly to enable instanceof shenanigans later in loot table datagen.

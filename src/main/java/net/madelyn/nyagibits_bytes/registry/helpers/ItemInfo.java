@@ -1,7 +1,7 @@
 package net.madelyn.nyagibits_bytes.registry.helpers;
 
 import net.madelyn.nyagibits_bytes.content.fluid.CustomBucketItem;
-import net.madelyn.nyagibits_bytes.content.item.CustomCurioItem;
+import net.madelyn.nyagibits_bytes.content.item.custom.CustomCurioItem;
 import net.madelyn.nyagibits_bytes.content.item.NBNBItem;
 import net.madelyn.nyagibits_bytes.misc.Utils;
 import net.minecraft.world.effect.MobEffect;

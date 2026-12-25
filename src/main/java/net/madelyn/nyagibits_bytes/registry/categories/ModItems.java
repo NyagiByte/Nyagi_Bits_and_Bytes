@@ -9,7 +9,7 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 
 import java.util.List;
 
-import static net.madelyn.nyagibits_bytes.content.item.CustomCurioItem.CurioFlags;
+import static net.madelyn.nyagibits_bytes.content.item.custom.CustomCurioItem.CurioFlags;
 import static net.madelyn.nyagibits_bytes.misc.Utils.Tab;
 
 public class ModItems {
