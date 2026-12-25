@@ -1,8 +1,8 @@
 package net.madelyn.nyagibits_bytes.registry.helpers;
 
 import net.madelyn.nyagibits_bytes.content.fluid.CustomBucketItem;
-import net.madelyn.nyagibits_bytes.content.item.custom.CustomCurioItem;
 import net.madelyn.nyagibits_bytes.content.item.NBNBItem;
+import net.madelyn.nyagibits_bytes.content.item.custom.CustomCurioItem;
 import net.madelyn.nyagibits_bytes.misc.Utils;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -14,6 +14,7 @@ import net.minecraft.world.level.material.Fluid;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.function.Function;
 import java.util.function.Supplier;
 
 public class ItemInfo {
@@ -27,7 +28,15 @@ public class ItemInfo {
     private String abbreviation = "";
     private ChemType chemType = ChemType.NONE;
     private int durability = -1;
+    //This is for the case we need a one-off item with unique logic attached to it and not have to merge the functionality into NBNBItem
+    //To see a similar system in use, see the Enriched Soul Soil over in the blocks registry.
+    Function<Item.Properties, Item> constructor = null;
 
+    public ItemInfo(Function<Item.Properties, Item> constructor, String id, Utils.Tab tab){
+        this.id = id;
+        this.tab = tab;
+        this.constructor = constructor;
+    }
 
     public ItemInfo(String id, Utils.Tab tab){
         this.id = id;
@@ -111,7 +120,7 @@ public class ItemInfo {
     public Item registerItem(){
         Item.Properties props = new Item.Properties();
         if(traits.contains(NBNBItem.ItemTraits.HAS_DURABILITY)) props.durability(durability);
-        Item ret = new NBNBItem(props, traits, burnTime, tint, chemical, abbreviation);
+        Item ret = constructor == null ? new NBNBItem(props, traits, burnTime, tint, chemical, abbreviation) : constructor.apply(props);
         Utils.CREATIVE_CACHE.get(tab).add(ret);
         return ret;
     }

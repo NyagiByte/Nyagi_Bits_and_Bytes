@@ -26,8 +26,9 @@ public class RichSoulSoilBlock extends NBNBBlock {
     @Override
     public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
         BlockState above = level.getBlockState(pos.above());
+        //This is the logic nether wart uses when growing. Replicating it should ensure compatibility.
         if(above.is(Blocks.NETHER_WART) && above.getValue(AGE) < 3
-        && ForgeHooks.onCropsGrowPre(level, pos.above(), above, true)){
+        && ForgeHooks.onCropsGrowPre(level, pos.above(), above, true)){ //the "true" here replaces the 10% chance to grow. If you want a dial to tweak, start here.
             above = above.setValue(AGE, above.getValue(AGE) + 1);
             level.setBlock(pos.above(), above, 2);
             ForgeHooks.onCropsGrowPost(level, pos.above(), above);

@@ -2,10 +2,11 @@ package net.madelyn.nyagibits_bytes.registry.categories;
 
 import net.madelyn.nyagibits_bytes.NyagiBits_Bytes;
 import net.madelyn.nyagibits_bytes.content.block.custom.RichSoulSoilBlock;
+import net.madelyn.nyagibits_bytes.misc.Utils.Tab;
 import net.madelyn.nyagibits_bytes.registry.ModRegistries;
 import net.madelyn.nyagibits_bytes.registry.helpers.BlockInfo;
-import net.madelyn.nyagibits_bytes.misc.Utils.Tab;
 import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.material.MapColor;
 
 import java.util.List;
 
@@ -79,7 +80,7 @@ public class ModBlocks {
         //Polished Livisite added 7/11/23 - Nyagi
         add(new BlockInfo("polished_livisite", SoundType.STONE, 2f, true, Tab.BLOCKS));
         //Flake added 7/11/23 - Nyagi - Texture: Tralomine
-        add(new BlockInfo("flake", (SoundType.AMETHYST), 150000f, true, Tab.BLOCKS));
+        add(new BlockInfo("flake", (SoundType.AMETHYST), 150000f, true, Tab.BLOCKS).map(MapColor.COLOR_BLACK));
         //Etched Living Wood added 7/11/23 - Nyagi
         add(new BlockInfo("etched_living_wood", SoundType.WOOD, 1f, true, Tab.BLOCKS));
         //Pulp added 5/16/24 - Nyagi
@@ -131,24 +132,24 @@ public class ModBlocks {
         //Glimmering Andesite added 6/6/25 - Nyagi
         add(new BlockInfo("glimmering_andesite",SoundType.STONE, 1f, true, Tab.BLOCKS));
         //Compact Industrial Scrap added 3/24/25 - Nyagi
-        add(new BlockInfo("scrap_industrial",SoundType.SAND, 1f, true, Tab.BLOCKS));
+        add(new BlockInfo("scrap_industrial",SoundType.SAND, 1f, true, Tab.BLOCKS).map(MapColor.COLOR_BROWN));
         //Agglomerated Carbo-Metallic Rock added 3/25/25 - Nyagi
-        add(new BlockInfo("carbometallic_rock",SoundType.STONE, 1f, true, Tab.BLOCKS));
+        add(new BlockInfo("carbometallic_rock",SoundType.STONE, 1f, true, Tab.BLOCKS).map(MapColor.DEEPSLATE));
         //Solidified Tholeiitic Basalt added 3/25/25 - Nyagi
-        add(new BlockInfo("basalt_tholeiitic_solid",SoundType.STONE, 1f, true, Tab.BLOCKS));
+        add(new BlockInfo("basalt_tholeiitic_solid",SoundType.STONE, 1f, true, Tab.BLOCKS).map(MapColor.TERRACOTTA_GREEN));
         //Pseudo Boninite Basalt  added 3/25/25 - Nyagi
         //https://www.scirp.org/journal/paperinformation?paperid=81718
-        add(new BlockInfo("basalt_boninite_pseudo",SoundType.STONE, 1f, true, Tab.BLOCKS));
+        add(new BlockInfo("basalt_boninite_pseudo",SoundType.STONE, 1f, true, Tab.BLOCKS).map(MapColor.TERRACOTTA_BROWN));
         //Impact Breccia added 3/25/25 - Nyagi
-        add(new BlockInfo("breccia",SoundType.METAL, 1f, true, Tab.BLOCKS));
+        add(new BlockInfo("breccia",SoundType.METAL, 1f, true, Tab.BLOCKS).map(MapColor.ICE));
         //Lechatelierite added 3/25/25 - Nyagi
-        add(new BlockInfo("lechatelierite",SoundType.GLASS, 1f, true, Tab.BLOCKS));
+        add(new BlockInfo("lechatelierite",SoundType.GLASS, 1f, true, Tab.BLOCKS).map(MapColor.COLOR_PURPLE));
         //Iridium Enriched Tektite Rock added 3/25/25 - Nyagi
-        add(new BlockInfo("iridium_tektite_rock",SoundType.GLASS, 1f, true, Tab.BLOCKS));
+        add(new BlockInfo("iridium_tektite_rock",SoundType.GLASS, 1f, true, Tab.BLOCKS).map(MapColor.TERRACOTTA_GRAY));
         //Loose Ejecta added 3/25/25 - Nyagi
-        add(new BlockInfo("ejecta",SoundType.SAND, 1f, true, Tab.BLOCKS));
+        add(new BlockInfo("ejecta",SoundType.SAND, 1f, true, Tab.BLOCKS).map(MapColor.TERRACOTTA_YELLOW));
         //Enriched Soul Soil added 12/25/26(merry crisis) - Barza
-        add(new BlockInfo(RichSoulSoilBlock::new, "enriched_soul_soil", SoundType.SOUL_SOIL, 1f, false, Tab.BLOCKS));
+        add(new BlockInfo(RichSoulSoilBlock::new, "enriched_soul_soil", SoundType.SOUL_SOIL, 1f, false, Tab.BLOCKS).map(MapColor.COLOR_BROWN));
     }
 
     //A small helper function to add the data for all 5 conglomerate ores for each type.

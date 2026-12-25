@@ -6,6 +6,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.MapColor;
 
 import java.util.function.Function;
 
@@ -18,8 +19,11 @@ public class BlockInfo {
     private int tint = -1;
     private boolean isTinted = false;
     private String abbreviation = "";
-    Function<BlockBehaviour.Properties, Block> constructor = null;
+    private MapColor mapColor = null;
 
+    Function<BlockBehaviour.Properties, Block> constructor = null;
+    //This is to be used when an extra class must be made for logic that only applies to a single block.
+    //To see it in use, see the registration of Enriched Soul Soil. This lets us drop in a custom subclass without having to fully integrate it within NBNBBlock
     public BlockInfo(Function<BlockBehaviour.Properties, Block> constructor, String id, SoundType soundtype, float str, boolean tool, Utils.Tab tab){
         this.constructor = constructor;
         this.id = id;
@@ -48,6 +52,13 @@ public class BlockInfo {
         return this;
     }
 
+    //You're not supposed to define fully custom ones.
+    //Look at the MapColor class and pick from there.
+    public BlockInfo map(MapColor color){
+        this.mapColor = color;
+        return this;
+    }
+
     public boolean isTinted(){
         return isTinted;
     }
@@ -72,6 +83,7 @@ public class BlockInfo {
         BlockBehaviour.Properties props = BlockBehaviour.Properties.of()
                 .strength(strength).sound(soundtype);
         if(requiresTool) props = props.requiresCorrectToolForDrops();
+        if(mapColor != null) props = props.mapColor(mapColor);
         if(constructor != null) return constructor.apply(props);
         return isTinted ? new NBNBBlock(props, tint) : new NBNBBlock(props);
     }
