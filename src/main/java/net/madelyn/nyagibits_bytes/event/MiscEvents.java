@@ -2,10 +2,10 @@ package net.madelyn.nyagibits_bytes.event;
 
 import com.google.common.collect.ImmutableMap;
 import net.madelyn.nyagibits_bytes.NyagiBits_Bytes;
-import net.madelyn.nyagibits_bytes.registry.categories.ModEnchantments;
 import net.madelyn.nyagibits_bytes.content.item.custom.CustomCurioItem;
 import net.madelyn.nyagibits_bytes.misc.ModTags;
 import net.madelyn.nyagibits_bytes.misc.Utils;
+import net.madelyn.nyagibits_bytes.registry.categories.ModEnchantments;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.ResourceLocation;

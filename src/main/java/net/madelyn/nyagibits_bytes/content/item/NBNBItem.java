@@ -1,6 +1,7 @@
 package net.madelyn.nyagibits_bytes.content.item;
 
 import net.madelyn.nyagibits_bytes.registry.helpers.IAbbreviatedItem;
+import net.madelyn.nyagibits_bytes.registry.helpers.ItemInfo;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.resources.language.I18n;
@@ -42,13 +43,22 @@ public class NBNBItem extends Item implements IAbbreviatedItem {
         this.abbreviation = "";
     }
 
-    public NBNBItem(Properties props, List<ItemTraits> traits, int burnTime, int tint, String chemical, String abbreviation){
+    /*public NBNBItem(Properties props, List<ItemTraits> traits, int burnTime, int tint, String chemical, String abbreviation){
         super(props);
         this.traits = traits;
         this.burnTime = burnTime;
         this.tint = tint;
         this.chemical = chemical;
         this.abbreviation = abbreviation;
+    }*/
+
+    public NBNBItem(ItemInfo.ItemProperties itemProperties){
+        super(itemProperties.properties());
+        this.traits = itemProperties.traits();
+        this.burnTime = itemProperties.burnTime();
+        this.tint = itemProperties.tint();
+        this.chemical = itemProperties.chemical();
+        this.abbreviation = itemProperties.abbreviation();
     }
 
     @Override

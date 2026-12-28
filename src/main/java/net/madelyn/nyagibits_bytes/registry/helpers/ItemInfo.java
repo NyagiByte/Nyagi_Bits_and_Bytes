@@ -30,9 +30,9 @@ public class ItemInfo {
     private int durability = -1;
     //This is for the case we need a one-off item with unique logic attached to it and not have to merge the functionality into NBNBItem
     //To see a similar system in use, see the Enriched Soul Soil over in the blocks registry.
-    Function<Item.Properties, Item> constructor = null;
+    Function<ItemProperties, Item> constructor = null;
 
-    public ItemInfo(Function<Item.Properties, Item> constructor, String id, Utils.Tab tab){
+    public ItemInfo(Function<ItemProperties, Item> constructor, String id, Utils.Tab tab){
         this.id = id;
         this.tab = tab;
         this.constructor = constructor;
@@ -120,7 +120,8 @@ public class ItemInfo {
     public Item registerItem(){
         Item.Properties props = new Item.Properties();
         if(traits.contains(NBNBItem.ItemTraits.HAS_DURABILITY)) props.durability(durability);
-        Item ret = constructor == null ? new NBNBItem(props, traits, burnTime, tint, chemical, abbreviation) : constructor.apply(props);
+        ItemProperties itemProperties = new ItemProperties(props, traits, burnTime, tint, chemical, abbreviation);
+        Item ret = constructor == null ? new NBNBItem(itemProperties) : constructor.apply(itemProperties);
         Utils.CREATIVE_CACHE.get(tab).add(ret);
         return ret;
     }
@@ -212,6 +213,8 @@ public class ItemInfo {
             return ret;
         }
     }
+
+    public record ItemProperties(Item.Properties properties, List<NBNBItem.ItemTraits> traits, int burnTime, int tint, String chemical, String abbreviation){}
 
     public enum ChemType{
         NONE, //Placeholder for non-chems

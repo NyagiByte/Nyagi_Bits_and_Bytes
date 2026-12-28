@@ -1,6 +1,7 @@
 package net.madelyn.nyagibits_bytes.registry.categories;
 
 import net.madelyn.nyagibits_bytes.NyagiBits_Bytes;
+import net.madelyn.nyagibits_bytes.content.item.custom.CustomWaxingItem;
 import net.madelyn.nyagibits_bytes.registry.ModRegistries;
 import net.madelyn.nyagibits_bytes.registry.helpers.ItemInfo;
 import net.minecraft.world.effect.MobEffects;
@@ -638,7 +639,7 @@ public class ModItems {
     // Cordite added 11/13/26 - Nyagi
     add(new ItemInfo("cordite", Tab.ITEMS));
     // Beeswax added 11/22/26 - Nyagi
-    add(new ItemInfo("beeswax", Tab.ITEMS));
+    add(new ItemInfo(CustomWaxingItem::new,"beeswax", Tab.ITEMS));
     // Solid Slack Wax added 11/23/26 - Nyagi
     add(new ItemInfo("slack_wax_solid", Tab.ITEMS));
     // Oil-Separated Slack Wax added 11/23/26 - Nyagi
