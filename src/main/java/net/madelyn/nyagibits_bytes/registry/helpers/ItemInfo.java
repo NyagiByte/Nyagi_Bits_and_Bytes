@@ -26,6 +26,9 @@ public class ItemInfo {
     private int tint = -1;
     private String chemical = "";
     private String abbreviation = "";
+    private float abbreviationScale = 1f;
+    private int abbreviationColMain = 0xFFFFFF;
+    private int getAbbreviationColShadow = 0x333333;
     private ChemType chemType = ChemType.NONE;
     private int durability = -1;
     //This is for the case we need a one-off item with unique logic attached to it and not have to merge the functionality into NBNBItem
@@ -72,9 +75,20 @@ public class ItemInfo {
         return this;
     }
 
-    public ItemInfo abbreviation(String element){
+    public ItemInfo abbreviation(String abbreviation){
+        return this.abbreviation(abbreviation, 1f);
+    }
+
+    public ItemInfo abbreviation(String abbreviation, float scale){
         traits.add(NBNBItem.ItemTraits.HAS_ABBREVIATION);
-        this.abbreviation = element;
+        this.abbreviation = abbreviation;
+        this.abbreviationScale = scale;
+        return this;
+    }
+
+    public ItemInfo abbreviationColor(int main, int shadow){
+        this.abbreviationColMain = main;
+        this.getAbbreviationColShadow = shadow;
         return this;
     }
 
@@ -120,7 +134,7 @@ public class ItemInfo {
     public Item registerItem(){
         Item.Properties props = new Item.Properties();
         if(traits.contains(NBNBItem.ItemTraits.HAS_DURABILITY)) props.durability(durability);
-        ItemProperties itemProperties = new ItemProperties(props, traits, burnTime, tint, chemical, abbreviation);
+        ItemProperties itemProperties = new ItemProperties(props, traits, burnTime, tint, chemical, abbreviation, abbreviationScale, abbreviationColMain, getAbbreviationColShadow);
         Item ret = constructor == null ? new NBNBItem(itemProperties) : constructor.apply(itemProperties);
         Utils.CREATIVE_CACHE.get(tab).add(ret);
         return ret;
@@ -214,7 +228,7 @@ public class ItemInfo {
         }
     }
 
-    public record ItemProperties(Item.Properties properties, List<NBNBItem.ItemTraits> traits, int burnTime, int tint, String chemical, String abbreviation){}
+    public record ItemProperties(Item.Properties properties, List<NBNBItem.ItemTraits> traits, int burnTime, int tint, String chemical, String abbreviation, float abbreviationScale, int abbreviationColorMain, int abbreviationColorShadow){}
 
     public enum ChemType{
         NONE, //Placeholder for non-chems

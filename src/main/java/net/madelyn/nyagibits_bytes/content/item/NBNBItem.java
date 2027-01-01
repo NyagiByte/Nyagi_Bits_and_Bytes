@@ -32,6 +32,9 @@ public class NBNBItem extends Item implements IAbbreviatedItem {
 
     private final String chemical;
     private final String abbreviation;
+    private final float abbreviationScale;
+    private final int abbreviationColorMain;
+    private final int abbreviationColorShadow;
 
 
     public NBNBItem(Properties props) {
@@ -41,6 +44,9 @@ public class NBNBItem extends Item implements IAbbreviatedItem {
         this.tint = -1;
         this.chemical = "";
         this.abbreviation = "";
+        this.abbreviationScale = 1f;
+        this.abbreviationColorMain = 0xFFFFFF;
+        this.abbreviationColorShadow = 0x333333;
     }
 
     /*public NBNBItem(Properties props, List<ItemTraits> traits, int burnTime, int tint, String chemical, String abbreviation){
@@ -59,6 +65,9 @@ public class NBNBItem extends Item implements IAbbreviatedItem {
         this.tint = itemProperties.tint();
         this.chemical = itemProperties.chemical();
         this.abbreviation = itemProperties.abbreviation();
+        this.abbreviationScale = itemProperties.abbreviationScale();
+        this.abbreviationColorMain = itemProperties.abbreviationColorMain();
+        this.abbreviationColorShadow = itemProperties.abbreviationColorShadow();
     }
 
     @Override
@@ -142,6 +151,16 @@ public class NBNBItem extends Item implements IAbbreviatedItem {
     @Override
     public String getAbbreviation(){
         return abbreviation;
+    }
+
+    public float getAbbreviationScale(){
+        return abbreviationScale;
+    }
+    public int getAbbreviationColorMain(){
+        return abbreviationColorMain;
+    }
+    public int getAbbreviationColorShadow(){
+        return abbreviationColorShadow;
     }
 
     public enum ItemTraits{

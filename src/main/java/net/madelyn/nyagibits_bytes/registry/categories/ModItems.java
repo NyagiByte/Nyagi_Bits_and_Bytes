@@ -523,11 +523,11 @@ public class ModItems {
       //  Bulk-Packed Stainless Mix Billet  added 6/1/26 - Nyagi
       add(new ItemInfo("billet_stainless", Tab.ITEMS));
       //  Blast-Smelted 1080 Mix Billet  added 6/1/26 - Nyagi
-      add(new ItemInfo("billet_blasted_1080", Tab.ITEMS));
+      add(new ItemInfo("billet_blasted_1080", Tab.ITEMS).abbreviation("HC", 0.75f));
       //  Blast-Smelted 15N20 Mix Billet  added 6/1/26 - Nyagi
-      add(new ItemInfo("billet_blasted_15n20", Tab.ITEMS));
+      add(new ItemInfo("billet_blasted_15n20", Tab.ITEMS).abbreviation("HC-N", 0.75f));
       //  Blast-Smelted Stainless Mix Billet  added 6/1/26 - Nyagi
-      add(new ItemInfo("billet_blasted_stainless", Tab.ITEMS));
+      add(new ItemInfo("billet_blasted_stainless", Tab.ITEMS).abbreviation("Sx", 0.75f));
     //  Dirty Glassware added 6/13/26 - Nyagi
     add(new ItemInfo("dirty_glassware", Tab.ITEMS));
     //  Cream added 6/29/26 - Nyagi
@@ -537,9 +537,9 @@ public class ModItems {
     //  Precipitated Casein added 6/29/26 - Nyagi
     add(new ItemInfo("casein_precipitated", Tab.ITEMS));
     //  High-Grade Casein added 6/29/26 - Nyagi
-    add(new ItemInfo("casein_high", Tab.ITEMS));
+    add(new ItemInfo("casein_high", Tab.ITEMS).abbreviation("↑"));
     //  Low-Grade Casein added 6/29/26 - Nyagi
-    add(new ItemInfo("casein_low", Tab.ITEMS));
+    add(new ItemInfo("casein_low", Tab.ITEMS).abbreviation("↓"));
     //  Casein Powder added 6/29/26 - Nyagi
     add(new ItemInfo("casein_powder", Tab.ITEMS));
     //  Whey Powder added 6/29/26 - Nyagi
@@ -557,11 +557,11 @@ public class ModItems {
     //  Uncut Porcelain Slab added 7/25/26 - Nyagi
     add(new ItemInfo("porcelain_slab_uncut", Tab.ITEMS));
     //  Small-Tile Porcelain added 7/25/26 - Nyagi
-    add(new ItemInfo("porcelain_slab_small", Tab.ITEMS));
+    add(new ItemInfo("porcelain_slab_small", Tab.ITEMS).abbreviation("S").abbreviationColor(0x2d55a4, 0x0e2f70));
     //  Medium-Tile Porcelain added 7/25/26 - Nyagi
-    add(new ItemInfo("porcelain_slab_med", Tab.ITEMS));
+    add(new ItemInfo("porcelain_slab_med", Tab.ITEMS).abbreviation("M").abbreviationColor(0x2d55a4, 0x0e2f70));
     //  Large-Tile Porcelain added 7/25/26 - Nyagi
-    add(new ItemInfo("porcelain_slab_large", Tab.ITEMS));
+    add(new ItemInfo("porcelain_slab_large", Tab.ITEMS).abbreviation("L").abbreviationColor(0x2d55a4, 0x0e2f70));
     //  Mini-Frasch Apparatus added 8/7/26 - Nyagi
     add(new ItemInfo("mini_frasch_apparatus", Tab.ITEMS));
     //  Un-Sifted Sulfur Pellets added 8/7/26 - Nyagi
@@ -601,27 +601,27 @@ public class ModItems {
     // Electrowinning Device added 10/8/26 - Nyagi
     add(new ItemInfo("electrowinning_device", Tab.ITEMS));
     // Fitted Pick (Mohs Hardness I) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_01", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_01", Tab.ITEMS).abbreviation("I", 0.75f));
     // Fitted Pick (Mohs Hardness II) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_02", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_02", Tab.ITEMS).abbreviation("II", 0.75f));
     // Fitted Pick (Mohs Hardness III) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_03", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_03", Tab.ITEMS).abbreviation("III", 0.75f));
     // Fitted Pick (Mohs Hardness VI) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_04", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_04", Tab.ITEMS).abbreviation("IV", 0.75f));
     // Fitted Pick (Mohs Hardness V) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_05", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_05", Tab.ITEMS).abbreviation("V", 0.75f));
     // Fitted Pick (Mohs Hardness VI) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_06", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_06", Tab.ITEMS).abbreviation("VI", 0.75f));
     // Fitted Pick (Mohs Hardness VII) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_07", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_07", Tab.ITEMS).abbreviation("VII", 0.75f));
     // Fitted Pick (Mohs Hardness VIII) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_08", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_08", Tab.ITEMS).abbreviation("VIII", 0.75f));
     // Fitted Pick (Mohs Hardness IX) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_09", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_09", Tab.ITEMS).abbreviation("IX", 0.75f));
     // Fitted Pick (Mohs Hardness X) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_10", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_10", Tab.ITEMS).abbreviation("X", 0.75f));
     // Fitted Pick (Mohs Hardness XI) added 11/8/26 - Nyagi
-    add(new ItemInfo("mohs_pick_11", Tab.ITEMS));
+    add(new ItemInfo("mohs_pick_11", Tab.ITEMS).abbreviation("XI", 0.75f));
     // Plastic Container added 11/11/26 - Nyagi
     add(new ItemInfo("plastic_container", Tab.ITEMS));
     // Mohs Hardness Fitted Pick Container added 11/11/26 - Nyagi
@@ -675,13 +675,13 @@ public class ModItems {
 
     //Scrap system
     //  Plastonium Paste I  added 2/3/26 - Nyagi
-    add(new ItemInfo("ball_plastic_i", Tab.ITEMS));
+    add(new ItemInfo("ball_plastic_i", Tab.ITEMS).abbreviation("P-I", 0.75f));
     //  Plastonium Paste II  added 2/3/26 - Nyagi
-    add(new ItemInfo("ball_plastic_ii", Tab.ITEMS));
+    add(new ItemInfo("ball_plastic_ii", Tab.ITEMS).abbreviation("P-II", 0.75f));
     //  Plastonium Paste III  added 2/3/26 - Nyagi
-    add(new ItemInfo("ball_plastic_iii", Tab.ITEMS));
+    add(new ItemInfo("ball_plastic_iii", Tab.ITEMS).abbreviation("P-III", 0.75f));
     //  Plastonium Paste IV  added 2/3/26 - Nyagi
-    add(new ItemInfo("ball_plastic_iv", Tab.ITEMS));
+    add(new ItemInfo("ball_plastic_iv", Tab.ITEMS).abbreviation("P-IV", 0.75f));
 
 
     //Tequeño

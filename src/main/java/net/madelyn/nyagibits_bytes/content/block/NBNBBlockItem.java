@@ -60,4 +60,16 @@ public class NBNBBlockItem extends BlockItem implements IAbbreviatedItem {
     public String getAbbreviation() {
         return abbreviation;
     }
+    //TODO: Implement this properly.
+    @Override
+    public float getAbbreviationScale(){
+        return 1f;
+    }
+    @Override
+    public int getAbbreviationColorMain(){
+        return 0xFFFFFF;
+    }
+    public int getAbbreviationColorShadow(){
+        return 0x333333;
+    }
 }

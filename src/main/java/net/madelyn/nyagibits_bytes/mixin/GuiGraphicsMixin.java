@@ -31,8 +31,9 @@ public abstract class GuiGraphicsMixin {
             pose().translate(0f,0f, 200f);
             pose().translate(x+2,y+1,0f);
             pose().scale(0.8F, 0.8F, 1F);
-            drawString(font, abbreviated.getAbbreviation(), 0,0, 0x333333, false);
-            drawString(font, abbreviated.getAbbreviation(), -1,0, 0xFFFFFF, false);
+            pose().scale(abbreviated.getAbbreviationScale(), abbreviated.getAbbreviationScale(), 1f);
+            drawString(font, abbreviated.getAbbreviation(), 0,0, abbreviated.getAbbreviationColorShadow(), false);
+            drawString(font, abbreviated.getAbbreviation(), -1,0, abbreviated.getAbbreviationColorMain(), false);
             pose().popPose();
         }
     }

@@ -79,7 +79,6 @@ public class ModRegistries {
 
 
     public static void register(IEventBus eventBus) {
-        NyagiBits_Bytes.LOGGER.info("ITEMS: {}",ITEMS.getEntries().size());
         ITEMS.register(eventBus);
         BLOCKS.register(eventBus);
         FLUIDS.register(eventBus);
