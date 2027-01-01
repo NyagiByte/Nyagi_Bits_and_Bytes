@@ -515,13 +515,13 @@ public class ModItems {
     //  Alloy Powder Billet added 6/1/26 - Nyagi
     add(new ItemInfo("billet_empty", Tab.ITEMS));
       //  Bulk-Packed Iron Billet  added 6/1/26 - Nyagi
-      add(new ItemInfo("billet_iron_bulk", Tab.ITEMS));
+      add(new ItemInfo("billet_iron_bulk", Tab.ITEMS).abbreviation("Sx", 0.75f));
       //  Bulk-Packed 1080 Mix Billet  added 6/1/26 - Nyagi
-      add(new ItemInfo("billet_1080", Tab.ITEMS));
+      add(new ItemInfo("billet_1080", Tab.ITEMS).abbreviation("HC", 0.75f));
       //  Bulk-Packed 15N20 Mix Billet  added 6/1/26 - Nyagi
-      add(new ItemInfo("billet_15n20", Tab.ITEMS));
+      add(new ItemInfo("billet_15n20", Tab.ITEMS).abbreviation("HC-N", 0.75f));
       //  Bulk-Packed Stainless Mix Billet  added 6/1/26 - Nyagi
-      add(new ItemInfo("billet_stainless", Tab.ITEMS));
+      add(new ItemInfo("billet_stainless", Tab.ITEMS).abbreviation("Sx", 0.75f));
       //  Blast-Smelted 1080 Mix Billet  added 6/1/26 - Nyagi
       add(new ItemInfo("billet_blasted_1080", Tab.ITEMS).abbreviation("HC", 0.75f));
       //  Blast-Smelted 15N20 Mix Billet  added 6/1/26 - Nyagi
